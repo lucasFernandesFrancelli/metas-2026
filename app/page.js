@@ -94,10 +94,24 @@ export default function Metas2026() {
   return (
     <div style={{ minHeight:"100vh", background:"linear-gradient(135deg,#0f0f0f 0%,#1a1208 100%)", fontFamily:"Georgia,serif", padding:"0 0 60px", color:"#f0e6d3" }}>
       <div style={{ textAlign:"center", padding:"52px 24px 36px" }}>
-        <div style={{ fontSize:"0.75rem", letterSpacing:"0.3em", color:"#c9a96e", textTransform:"uppercase", marginBottom:14 }}>✦ seu ano, suas escolhas ✦</div>
+        <div style={{ fontSize:"0.75rem", letterSpacing:"0.3em", color:"#c9a96e", textTransform:"uppercase", marginBottom:14 }}>✦ suas escolhas ✦</div>
         <h1 style={{ margin:0, fontSize:"clamp(2.4rem,6vw,3.8rem)", fontWeight:"400", color:"#f0e6d3", letterSpacing:"0.04em", lineHeight:1.1 }}>
           Metas <span style={{ color:"#c9a96e" }}>2026</span>
         </h1>
+        <div style={{ marginTop: 28, display: "flex", justifyContent: "center" }}>
+  <img
+    src="/gata.jpeg"
+    alt="Minha gatinha"
+    style={{
+      width: 140,
+      height: 140,
+      borderRadius: "50%",
+      objectFit: "cover",
+      border: "3px solid #c9a96e",
+      boxShadow: "0 0 24px rgba(201,169,110,0.35)",
+    }}
+  />
+</div>
         <div style={{ marginTop:10, fontSize:"0.9rem", color:"#8a7560", letterSpacing:"0.05em" }}>27 intenções para um ano extraordinário</div>
         <div style={{ maxWidth:420, margin:"32px auto 0" }}>
           <div style={{ display:"flex", justifyContent:"space-between", marginBottom:8, fontSize:"0.8rem", color:"#8a7560", letterSpacing:"0.08em" }}>
